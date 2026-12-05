@@ -47,7 +47,7 @@
 ### 🔭 Right now
 
 - Growing **PanelPrep** and shipping LLM agents that do real work
-- Open to **data science / analytics** roles and ML competition teammates (Kaggle)
+- Into **data science, GenAI, LLMs, analytics** and all things data
 
 ---
 
