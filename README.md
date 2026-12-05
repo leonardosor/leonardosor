@@ -20,10 +20,39 @@
 | **[GTM Lab](https://gtmlab-ten.vercel.app)** · [code](https://github.com/leonardosor/GTM_lab) | Go-to-market decision workbench: takes a product from "what can we prove?" to "should we do this?" in four steps, on real NYC building and Local Law 97 data. | TypeScript · Next.js |
 | **[SchoolRank](https://schoolrank.vercel.app/)** · [code](https://github.com/leonardosor/Ed_outcomes) | Maps educational attainment and economic affluence at the school level. | Next.js · Convex · Postgres/PostGIS · dbt · Streamlit |
 | **[Home Buddy](https://home-buddy-tau.vercel.app)** · [code](https://github.com/leonardosor/home_buddy) | Tells SE Michigan home buyers whether a listing is overpriced, fair or underpriced, adjusting for comps, condition, crime, commute and nearby hazards. | JavaScript · RentCast API |
-| **[job-search-agent](https://github.com/leonardosor/job-search-agent)** | Autonomous daily job-search agent: pulls fresh postings, scores "stretch" matches against a resume, filters by pay and emails a digest. | JavaScript · GitHub Actions · LLMs |
 | **[OCR-agent](https://github.com/leonardosor/OCR-agent)** | Capstone: extracts body text from scanned financial forms with a fine-tuned YOLOv8 layout model and Tesseract, stored in Postgres. | Python · YOLOv8 · Tesseract · Docker |
-| **[personal_ai](https://github.com/leonardosor/personal_ai)** | Local, GPU-accelerated assistant with camera vision and voice in/out. | Python · llama.cpp · Streamlit |
 | **[MegaTech Robot Wars](https://leonardosor.github.io/galaga_copilot/)** · [code](https://github.com/leonardosor/galaga_copilot) | Retro arcade shooter with 5 weapons, playable in the browser. 🎮 | Python · pygame · WebAssembly |
+
+### 🔀 Recent pull requests
+
+<!-- PRS:START -->
+- 🟢 Open · [feat(run): full extract_ac for numbered acceptance criteria](https://github.com/JamshidS/aiset/pull/144) in **JamshidS/aiset** · 2026-12-04
+- 🟢 Open · [feat(run): full parse_claims / count_claims for (V)/(S)/(?) labels](https://github.com/JamshidS/aiset/pull/143) in **JamshidS/aiset** · 2026-12-04
+- 🟢 Open · [Add Go backend for geometric operations with 2-5x performance gain](https://github.com/leonardosor/kaggle_santa/pull/1) in **leonardosor/kaggle_santa** · 2026-02-17
+- 🟣 Merged · [Dev](https://github.com/joehiggi/siads-699/pull/11) in **joehiggi/siads-699** · 2025-11-17
+- 🟣 Merged · [Dev](https://github.com/joehiggi/siads-699/pull/10) in **joehiggi/siads-699** · 2025-11-15
+- 🟣 Merged · [Dev branch](https://github.com/joehiggi/siads-699/pull/9) in **joehiggi/siads-699** · 2025-11-15
+- 🟣 Merged · [Leo OCR](https://github.com/joehiggi/siads-699/pull/6) in **joehiggi/siads-699** · 2025-11-06
+- 🟣 Merged · [Leo container](https://github.com/joehiggi/siads-699/pull/5) in **joehiggi/siads-699** · 2025-11-02
+
+<details><summary>Show 11 more</summary>
+
+- 🟣 Merged · [cleaning up docker-compose from hard coded env vars and created .env to manage](https://github.com/joehiggi/siads-699/pull/3) in **joehiggi/siads-699** · 2025-10-30
+- 🟣 Merged · [Adding postgresql init script in container - added psql to image](https://github.com/joehiggi/siads-699/pull/2) in **joehiggi/siads-699** · 2025-10-29
+- 🟣 Merged · [docker files](https://github.com/joehiggi/siads-699/pull/1) in **joehiggi/siads-699** · 2025-10-25
+- 🟣 Merged · [2nd pass](https://github.com/leonardosor/school_buddy/pull/10) in **leonardosor/school_buddy** · 2025-10-19
+- 🟣 Merged · [Dev to main ](https://github.com/leonardosor/school_buddy/pull/7) in **leonardosor/school_buddy** · 2025-10-06
+- 🟣 Merged · [pwsh script to run dbt and dbt query](https://github.com/leonardosor/school_buddy/pull/6) in **leonardosor/school_buddy** · 2025-09-28
+- 🟣 Merged · [Data Pipeline](https://github.com/leonardosor/school_buddy/pull/5) in **leonardosor/school_buddy** · 2025-09-28
+- 🟣 Merged · [rebase](https://github.com/leonardosor/school_buddy/pull/4) in **leonardosor/school_buddy** · 2025-09-03
+- 🟣 Merged · [Dev](https://github.com/leonardosor/school_buddy/pull/3) in **leonardosor/school_buddy** · 2025-09-03
+- 🟣 Merged · [Remove config.json from tracking](https://github.com/leonardosor/school_buddy/pull/2) in **leonardosor/school_buddy** · 2025-08-11
+- 🟣 Merged · [dev branch](https://github.com/leonardosor/school_buddy/pull/1) in **leonardosor/school_buddy** · 2025-08-11
+
+</details>
+
+<sub>19 pull requests since 2025 · auto-updated daily</sub>
+<!-- PRS:END -->
 
 ### 🛠️ Toolbox
 
