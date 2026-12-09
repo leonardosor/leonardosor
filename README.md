@@ -26,6 +26,7 @@
 ### 🔀 Recent pull requests
 
 <!-- PRS:START -->
+- 🟢 Open · [feat(benchmarks): synthetic eval set with ground truth (#19 part 1/4)](https://github.com/pranjalparmar/fastdocparse/pull/107) in **pranjalparmar/fastdocparse** · 2026-12-09
 - 🟢 Open · [feat(templates): compact report format for agent reports](https://github.com/JamshidS/aiset/pull/147) in **JamshidS/aiset** · 2026-12-08
 - 🟢 Open · [feat(run): gate 2 asks before publishing with open criteria](https://github.com/JamshidS/aiset/pull/146) in **JamshidS/aiset** · 2026-12-08
 - 🟢 Open · [feat(run): full parse_verdicts for AC-n verdicts](https://github.com/JamshidS/aiset/pull/145) in **JamshidS/aiset** · 2026-12-08
@@ -33,10 +34,10 @@
 - 🟣 Merged · [Fix security advisories: Next.js 16.5.0, ws override](https://github.com/leonardosor/GTM_lab/pull/7) in **leonardosor/GTM_lab** · 2026-12-05
 - 🟣 Merged · [Add GTM Lab](https://github.com/up-for-grabs/up-for-grabs.net/pull/6577) in **up-for-grabs/up-for-grabs.net** · 2026-12-05
 - 🟣 Merged · [feat(run): full extract_ac for numbered acceptance criteria](https://github.com/JamshidS/aiset/pull/144) in **JamshidS/aiset** · 2026-12-04
+
+<details><summary>Show 18 more</summary>
+
 - 🟣 Merged · [feat(run): full parse_claims / count_claims for (V)/(S)/(?) labels](https://github.com/JamshidS/aiset/pull/143) in **JamshidS/aiset** · 2026-12-04
-
-<details><summary>Show 17 more</summary>
-
 - 🟢 Open · [Add Go backend for geometric operations with 2-5x performance gain](https://github.com/leonardosor/kaggle_santa/pull/1) in **leonardosor/kaggle_santa** · 2026-02-17
 - 🟣 Merged · [Dev](https://github.com/joehiggi/siads-699/pull/11) in **joehiggi/siads-699** · 2025-11-17
 - 🟣 Merged · [Dev](https://github.com/joehiggi/siads-699/pull/10) in **joehiggi/siads-699** · 2025-11-15
@@ -57,7 +58,7 @@
 
 </details>
 
-<sub>25 pull requests since 2025 · auto-updated daily</sub>
+<sub>26 pull requests since 2025 · auto-updated daily</sub>
 <!-- PRS:END -->
 
 ### 🛠️ Toolbox
